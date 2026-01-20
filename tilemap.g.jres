@@ -1,0 +1,44 @@
+{
+    "transparency16": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true
+    },
+    "niveau1": {
+        "id": "niveau1",
+        "mimeType": "application/mkcd-tilemap",
+        "data": "MTAxMTAwMTAwMDBlMDkwOTA5MDkxMzE1MGUwZTA5MDkwOTA5MDkwOTE3MTAwOTA0MDUwOTA5MDQwYjBiMGIwYjA1MTQxNDE0MGUxNDE0MDkwMjA2MDkwZTAyMGMwYzBjMGMwNjBlMGUwOTA5MGUxMTBlMDIwNjA5MDkwMjBjMGMwYzBjMDYxNDE0MDkxNDE0MTQwOTAyMDYwOTA5MDIwYzBjMGMwYzA2MGUwZTBlMDkwOTExMDkwMjA2MGUwOTAyMGQwZDBkMGQwODBlMTQxNDE0MTQxNDA5MDIwNjA5MDkwMjBhMDkwZTA5MDkwZjBlMDkwOTExMTEwOTAyMDYwOTA5MDIwOTA5MDkwZTA5MGYwOTA5MGUxMTExMDkwMjA2MDkwOTAyMDkwZTA5MDkwOTBmMDkwOTBlMTExMjBlMDIwNjA5MGUwMjBiMGIwYjBiMDUwOTBlMDkwZTExMTEwOTAyMDcwOTA5MDIwYzBjMGMwYzA2MDkwZTA5MGUwOTEyMDkwMjA3MDkwOTAyMGMwYzBjMGMwNjBlMGUwOTA5MDkxMjA5MDIwNzA5MDkwMjBkMGQwZDBkMDgwOTA5MDkwOTBlMTIwOTAyMDcwZTA5MDIwZTA5MDkwOTBlMGYwZTBlMDkwOTEyMGUwMjA3MDkwZTAyMDkwOTBlMDkwOTBmMDkwOTA5MDkxMjAxMDMwODA5MGEwMzBhMGUwOTBlMDkwZjA5MDkwOTBlMTYwMDAwMDAwMDAwMDAwMDAwMDAyMjAwMjIyMjIyMDAwMDAwMjAwMjIwMDAwMDAyMDAwMDAwMjIwMDAyMDAyMDAwMDAwMDIwMDIyMDAwMDAwMjAwMDAwMDIyMDAyMjIyMjIwMDAwMDAyMDAyMjAwMDAwMDAwMDAwMDAyMjAwMDIwMDAwMDAwMDAwMjAwMjIwMDAwMDAwMDAwMDAwMjIwMDIyMjIyMjAwMDAwMDIwMDIyMDAwMDAwMjAwMDAwMDIyMDAwMjAwMjAwMDAwMDAyMDAyMjAyMjIyMDIwMDAwMDAyMjAwMDIwMDAwMDAwMDAwMjAwMjIwMDAwMDAwMDAwMDAwMjIwMDAyMDAwMDAwMDAwMA==",
+        "tileset": [
+            "myTiles.transparency16",
+            "sprites.dungeon.stairSouth",
+            "sprites.dungeon.purpleOuterWest1",
+            "sprites.dungeon.purpleOuterSouthEast",
+            "sprites.dungeon.purpleOuterNorthWest",
+            "sprites.dungeon.purpleOuterNorthEast",
+            "sprites.dungeon.purpleOuterEast0",
+            "sprites.dungeon.purpleOuterEast1",
+            "sprites.dungeon.purpleOuterSouthWest",
+            "sprites.dungeon.floorLight4",
+            "sprites.dungeon.chestClosed",
+            "sprites.dungeon.purpleOuterNorth1",
+            "sprites.dungeon.collectibleInsignia",
+            "sprites.dungeon.purpleOuterSouth1",
+            "sprites.dungeon.floorLightMoss",
+            "sprites.dungeon.floorMixed",
+            "sprites.dungeon.chestOpen",
+            "sprites.dungeon.floorLight1",
+            "sprites.dungeon.floorLight0",
+            "sprites.dungeon.doorOpenEast",
+            "sprites.dungeon.hazardLava0",
+            "sprites.dungeon.floorLight3",
+            "sprites.dungeon.stairNorth",
+            "sprites.dungeon.collectibleRedCrystal"
+        ],
+        "displayName": "niveau1"
+    },
+    "*": {
+        "mimeType": "image/x-mkcd-f4",
+        "dataEncoding": "base64",
+        "namespace": "myTiles"
+    }
+}
